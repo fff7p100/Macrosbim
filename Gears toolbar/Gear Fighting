@@ -2,33 +2,32 @@ import subprocess
 import time
 
 # 1
-mouse.click_relative(689, 71, 1)
+mouse.click_relative(831, 77, 1)
 time.sleep(0.08)
-mouse.click_relative(804, 167, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-mouse.click_relative(804, 167, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-
 
 keyboard.send_keys("d")
-time.sleep(0.06)
+time.sleep(0.05)
 keyboard.send_keys("i")
 time.sleep(0.06)
 keyboard.send_keys("a")
 time.sleep(0.06)
 
 
-mouse.click_relative(942, 379, 1)
+mouse.click_relative(1170, 528, 1)
 time.sleep(0.08)
+
 
 
 
 # 2
-mouse.click_relative(804, 167, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-mouse.click_relative(804, 167, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-
 
 keyboard.send_keys("c")
 time.sleep(0.05)
@@ -40,18 +39,17 @@ keyboard.send_keys("l")
 time.sleep(0.06)
 
 
-mouse.click_relative(1183, 251, 1)
+mouse.click_relative(871, 339, 1)
 time.sleep(0.08)
 
 
 
 
 # 3
-mouse.click_relative(804, 167, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-mouse.click_relative(804, 167, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-
 
 keyboard.send_keys("d")
 time.sleep(0.05)
@@ -63,41 +61,62 @@ keyboard.send_keys("g")
 time.sleep(0.06)
 
 
-mouse.click_relative(1178, 375, 1)
+mouse.click_relative(1439, 513, 1)
 time.sleep(0.08)
 
 
 
 
-# 3
-mouse.click_relative(804, 167, 1)
+# 4
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-mouse.click_relative(804, 167, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
 
+keyboard.send_keys("f")
+time.sleep(0.05)
+keyboard.send_keys("l")
+time.sleep(0.05)
+keyboard.send_keys("y")
+time.sleep(0.06)
+keyboard.send_keys("i")
+time.sleep(0.06)
+
+
+mouse.click_relative(1158, 524, 1)
+time.sleep(0.08)
+
+
+
+
+# 5
+mouse.click_relative(885, 215, 1)
+time.sleep(0.08)
+mouse.click_relative(885, 215, 1)
+time.sleep(0.08)
 
 keyboard.send_keys("i")
-time.sleep(0.05)
+time.sleep(0.06)
 keyboard.send_keys("n")
-time.sleep(0.05)
+time.sleep(0.06)
 keyboard.send_keys("v")
 time.sleep(0.06)
 keyboard.send_keys("i")
 time.sleep(0.06)
 
 
-mouse.click_relative(935, 247, 1)
+
+mouse.click_relative(1147, 335, 1)
 time.sleep(0.08)
 
 
 
 
-#N/A
-mouse.click_relative(804, 167, 1)
+# 6
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-mouse.click_relative(804, 167, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-
 
 keyboard.send_keys("t")
 time.sleep(0.06)
@@ -111,15 +130,17 @@ keyboard.send_keys("a")
 time.sleep(0.06)
 
 
-mouse.click_relative(940, 242, 1)
+mouse.click_relative(1163, 333, 1)
 time.sleep(0.08)
+
+
 
 
 
 #9/0 
-mouse.click_relative(804, 167, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-mouse.click_relative(804, 167, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
 
 
@@ -137,11 +158,11 @@ keyboard.send_keys("l")
 time.sleep(0.06)
 
 
-mouse.click_relative(942, 253, 1)
+mouse.click_relative(1148, 329, 1)
 time.sleep(0.05)
-mouse.click_relative(942, 253, 1)
+mouse.click_relative(1148, 329, 1)
 time.sleep(0.05)
-mouse.click_relative(942, 253, 1)
+mouse.click_relative(1148, 329, 1)
 time.sleep(0.05)
 
 
@@ -150,13 +171,10 @@ time.sleep(0.05)
 
 
 # inventory
-mouse.click_relative(689, 71, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-mouse.click_relative(804, 167, 1)
+mouse.click_relative(885, 215, 1)
 time.sleep(0.08)
-mouse.click_relative(804, 167, 1)
-time.sleep(0.08)
-
 
 keyboard.send_keys("o")
 time.sleep(0.05)
@@ -168,9 +186,3 @@ keyboard.send_keys("r")
 time.sleep(0.06)
 keyboard.send_keys("s")
 time.sleep(0.06)
-keyboard.send_keys("e")
-time.sleep(0.06)
-
-
- 
-
