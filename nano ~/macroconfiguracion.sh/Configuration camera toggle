@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+export YDOTOOL_SOCKET="/run/user/$(id -u)/.ydotool_socket"
+
+WIN_X=0
+WIN_Y=0
+if command -v xdotool >/dev/null 2>&1; then
+  GEO="$(xdotool getactivewindow getwindowgeometry --shell 2>/dev/null || true)"
+  if [ -n "$GEO" ]; then
+    eval "$GEO"
+    WIN_X="${X:-0}"
+    WIN_Y="${Y:-0}"
+  fi
+fi
+
+# 1
+ydotool mousemove -a -x "$((WIN_X + 20))" -y "$((WIN_Y + -53))"
+sleep 0.1
+ydotool click 0xC0
+sleep 0.1
+
+# 2
+ydotool mousemove -a -x "$((WIN_X + 250))" -y "$((WIN_Y + -20))"
+sleep 0.2
+ydotool click 0xC0
+sleep 0.2
+
+# 3
+ydotool mousemove -a -x "$((WIN_X + 350))" -y "$((WIN_Y + 100))"
+PASOS_SCROLL=14
+for _ in $(seq 1 "$PASOS_SCROLL"); do
+  ydotool mousemove -w -x 0 -y -3
+  sleep 0.01
+done
+ydotool mousemove -a -x "$((WIN_X + 350))" -y "$((WIN_Y + 10))"
+sleep 0.1
+ydotool click 0xC0
+ydotool click 0xC0
+ydotool click 0xC0
