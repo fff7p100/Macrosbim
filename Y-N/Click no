@@ -1,8 +1,0 @@
-import time
-
-for _ in range(500):
-    
-    keyboard.send_keys("1")
-    
-    time.sleep(0.0005)
-    
